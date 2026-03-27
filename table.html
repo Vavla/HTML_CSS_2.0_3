@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang = "ru">
+<head>
+    <meta charset="UTF-8">
+    <link rel = "stylesheet" type = "text/css" href = "CSS/styles.css">
+    <title>
+        Города Китая
+    </title>
+    <script src="http://d3js.org/d3.v7.min.js"> </script>
+    <script src="JavaScript/data.js"></script>
+    <script src="JavaScript/main.js"></script>
+    <script src="JavaScript/table.js" ></script>
+    <script src="JavaScript/filter.js"></script>
+    <script src="JavaScript/sort.js" ></script>
+    <script src="JavaScript/chart.js"></script>
+</head>
+<body>
+   <div class="header">
+        <div>
+            Города Китая/Азия рядом
+        </div>
+        <div class="menu">
+            <a href="site.html" id="mainBtn">Главная</a>
+            <a href="#" id="tableBtn">Таблица</a>
+        </div>
+   </div>
+   <div class="forms">
+   <form id="filter">
+            <h3> Фильтр</h3>
+            <p>
+                <label for="name">Название: </label>
+                <input type="text" id="name">
+            </p>
+            <p>
+                <label for="beginAge">Возраст города: </label>
+                <label> от <input type="number" id="beginAge"></label>
+                <label>до <input type="number" id="endAge"></label>
+            </p>
+            <p>
+                <label for="climat">Климат: </label>
+                <input type="text" id="climat">
+            </p>
+            <p>
+                <label for="beginHeight">Высота над уровнем моря: </label>
+                <label>от <input type="number" id="beginHeight"></label>
+                <label>до <input type="number" id="endHeight"></label>
+            </p>
+            <p>
+                <label for="beginSquare">Площадь: </label>
+                <label>от <input type="number" id="beginSquare"></label>
+                <label>до <input type="number" id="endSquare"></label>
+            </p>
+            <p>
+                <label for="beginPopulation">Численность населения: </label>
+                <label>от <input type="number" id="beginPopulation"></label>
+                <label>до <input type="number" id="endPopulation"></label>
+            </p>
+            <p>
+                <label for="administrativeUnit">Административная единица: </label>
+                <label><input type="text" id="administrativeUnit"></label>
+            </p>
+            <p>
+                <label for="beginMoney">Средняя зарплата: </label>
+                <label>от <input type="number" id="beginMoney"></label>
+                <label>до <input type="number" id="endMoney"></label>
+            </p>
+            <p>
+                <label for="beginIndex">Индекс стоимости жизни:  </label>
+                <label>от <input type="number" id="beginIndex"></label>
+                <label>до <input type="number" id="endIndex"></label>
+            </p>
+            <p>
+                <label for="economics">Сфера экономики: </label>
+                <label><input type="text" id="economics"></label>
+            </p>
+            <p>
+                <label for="language">Диалект: </label>
+                <label><input type="text" id="language"></label>
+            </p>
+            <p>
+                <label for="places">Достопримечательности: </label>
+                <label><input type="text" id="places"></label>
+            </p>
+            <input type="button" value="Найти" id="searchBtn">
+            <input type="button" value="Отчистить фильтры" id="clearBtn">
+        </form>
+        <form id="sort">
+            <h3> Сортировка</h3>
+            <p> Сортировать по</p>
+            <p>
+            <select id="fieldsFirst">
+            </select> 
+            по убыванию? <input  type="checkbox"  id="fieldsFirstDesc">
+            </p>
+            <p> 
+            <select id="fieldsSecond">
+            </select> 
+            по убыванию? <input  type="checkbox"  id="fieldsSecondDesc">
+            </p>
+            <p> 
+            <select id="fieldsThird">
+            </select> 
+            по убыванию? <input  type="checkbox"  id="fieldsThirdDesc">
+            </p>
+            <input type="button" value="Сортировать" id="sortBtn"> 
+            <input type="button" value="Сбросить сортировку" id="clearSortBtn">
+    </form> 
+    </div>
+    <br>
+  <form id="setting">
+    Значение по оси ОХ<br>
+    <label><input type="radio" name='ox' id="admin" >Административная единица</label><br>
+    <label><input type="radio" name='ox' id="money">Средняя зарплата</label><br>
+    Значение по оси ОY<br>
+    <label><input type="checkbox" name='oy' id="maxP">Максимальная площадь</label><br>
+    <label><input type="checkbox" name='oy' id="minP">Минимальная площадь</label><br>
+    Тип графика<br>
+    <select id="graph">
+      <option value="0">Точечная диаграмма</option>
+      <option value="1">Гистограмма</option>
+      <option value="2">График</option>
+    </select><br>
+    <button type="button" id="drawBtn">Построить</button>
+  </form>
+  <svg></svg>
+    <br>
+  <button id="showBtn">Скрыть таблицу</button>  
+    <table id="list">
+    </table> 
+    <br>
+    <hr>
+    <p>
+        <span>Разработала Власова Валерия, студентка группы Б9123-09.03.04(3)</span>
+        <br>
+        <span class="footer">
+            2025
+        </span>
+    </p>
+</body>
+</html>
